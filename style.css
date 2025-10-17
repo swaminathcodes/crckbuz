@@ -232,7 +232,7 @@
   }
 
   .inner .tab ul li {
-      font-size: 14px;
+      font-size: 18px;
       color: #222;
       margin-bottom: 5px;
       white-space: nowrap;
@@ -607,7 +607,7 @@
   }
 
   .right .features figcaption {
-      font-size: 14px;
+      font-size: 16px;
       line-height: 1.5;
       color: #fff;
       padding-top: 118px;
@@ -666,7 +666,7 @@
 
   .right .news figure figcaption p:first-child {
 
-      font-size: 14px;
+      font-size: 15px;
       line-height: 20px;
       color: #222;
       margin-bottom: 15px;
